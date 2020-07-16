@@ -1,5 +1,6 @@
 
 ### Meet Up
+- [2020/07/08](https://github.com/HyungJune/AlgorithmSelfStudy/wiki/Meeting---20200708)
 - [2020/06/10](https://github.com/HyungJune/AlgorithmSelfStudy/wiki/Meeting---20200610)
 - [2020/06/01](https://github.com/HyungJune/AlgorithmSelfStudy/wiki/Meeting---20200601)
 - [2020/05/25](https://github.com/HyungJune/AlgorithmSelfStudy/wiki/Meeting---20200525)
