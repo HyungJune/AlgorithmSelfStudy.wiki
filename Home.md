@@ -12,6 +12,3 @@ Welcome to the AlgorithmSelfStudy wiki!
 ### 축약
   - APSS (Algorithmic Problem Solving Strategies)
     - 프로그래밍 대회에서 배우는 알고리즘 문제해결 전략이라는 책으로 부터 참고한 자료
-
-### Meet Up
-  - [2020/04/06](https://github.com/HyungJune/AlgorithmSelfStudy/wiki/Meeting---20200406)
