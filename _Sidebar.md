@@ -27,3 +27,7 @@
   26. [Single Number](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Single%20Number.md)
   27. [Number of Good Pairs](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Number%20of%20Good%20Pairs.md)
   28. [Running Sum of 1d Array](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Running%20Sum%20of%201d%20Array.md)
+  29. [Number Of Islands](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Number%20Of%20Islands.md)
+  30. [Group the People Given the Group Size They Belong To](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Group%20the%20People%20Given%20the%20Group%20Size%20They%20Belong%20To.md)
+  31. [Invert Binary Tree](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Invert%20Binary%20Tree.md)
+  32. [Reverse Linked List](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Reverse%20Linked%20List.md)
