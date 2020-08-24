@@ -38,3 +38,7 @@
   37. [2 Keys Keyboard](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/2%20Keys%20Keyboard.md)
   38. [Validate IP Address](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Validate%20IP%20Address.md)
   39. [Product of Array Except Self](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Product%20of%20Array%20Except%20Self.md)
+  40. [Excel Sheet Column Number](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Excel%20Sheet%20Column%20Number.md)
+  41. [3Sum Closet](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/3Sum%20Closet.md)
+  42. [Queue Reconstruction by Height](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Queue%20Reconstruction%20by%20Height.md)
+  43. [Majority Element](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Majority%20Element.md)
