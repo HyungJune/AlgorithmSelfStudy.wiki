@@ -44,3 +44,5 @@
   43. [Majority Element](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Majority%20Element.md)
   44. [Max Increase to Keep City Skyline](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Max%20Increase%20to%20Keep%20City%20Skyline.md)
   45. [Total Hamming Distance](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Total%20Hamming%20Distance.md)
+  46. [Permutations](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Permutations.md)
+  47. [Move Zeroes](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Move%20Zeroes.md)
