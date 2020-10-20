@@ -42,4 +42,5 @@
   41. [3Sum Closet](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/3Sum%20Closet.md)
   42. [Queue Reconstruction by Height](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Queue%20Reconstruction%20by%20Height.md)
   43. [Majority Element](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Majority%20Element.md)
-  44. 
+  44. [Max Increase to Keep City Skyline](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Max%20Increase%20to%20Keep%20City%20Skyline.md)
+  45. [Total Hamming Distance](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Total%20Hamming%20Distance.md)
