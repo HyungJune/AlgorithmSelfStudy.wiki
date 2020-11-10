@@ -48,3 +48,5 @@
   47. [Move Zeroes](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Move%20Zeroes.md)
   48. [Print Immutable Linked List in Reverse](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Print%20Immutable%20Linked%20List%20in%20Reverse.md)
   49. [Dot Product of Two Sparse Vectors](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Dot%20Product%20of%20Two%20Sparse%20Vectors.md)
+  50. [Shuffle the Array](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Shuffle%20the%20Array.md)
+  51. [Deepest Leaves Sum](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Deepest%20Leaves%20Sum.md)
