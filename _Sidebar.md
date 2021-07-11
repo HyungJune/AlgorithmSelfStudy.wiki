@@ -50,3 +50,4 @@
   49. [Dot Product of Two Sparse Vectors](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Dot%20Product%20of%20Two%20Sparse%20Vectors.md)
   50. [Shuffle the Array](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Shuffle%20the%20Array.md)
   51. [Deepest Leaves Sum](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Deepest%20Leaves%20Sum.md)
+  52. [Letter Combinations of a Phone Number](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Letter%20Combinations%20of%20a%20Phone%20Number.md)
