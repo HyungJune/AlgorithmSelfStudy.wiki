@@ -57,4 +57,4 @@
   56. [Group Anagrams](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Group%20Anagrams.md)
   57. [Convert Sorted Array to Binary Search Tree](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Convert%20Sorted%20Array%20to%20Binary%20Search%20Tree.md)
   58. [Linked List Cycle](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Linked%20List%20Cycle.md)
-  59. [Generate Parentheses](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Generate%20Parentheses)
+  59. [Generate Parentheses](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Generate%20Parentheses.md)
