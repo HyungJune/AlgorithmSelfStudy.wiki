@@ -2,6 +2,8 @@
 - 하람
   - Convert Sorted Array to Binary Search Tree
   - Linked List Cycle
+- 동규
+  - Generate Parentheses
 # 2021-07-20 (Tue)
 - 하람
   - 웹 프로그래밍을 위한 자바스크립트 기본 편 Chapter06
