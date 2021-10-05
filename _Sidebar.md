@@ -60,3 +60,4 @@
   59. [Generate Parentheses](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Generate%20Parentheses.md)
   60. [4Sum](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/4Sum.md)
   61. [Unique Paths](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Unique%20Paths.md)
+  62. [Diameter of Binary Tree](https://github.com/HyungJune/AlgorithmSelfStudy/blob/master/Problems/Diameter%20of%20Binary%20Tree.md)
